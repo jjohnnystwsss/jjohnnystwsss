@@ -11,6 +11,7 @@
 
 | Project | What I did |
 |---|---|
+| [bevyengine/bevy](https://github.com/bevyengine/bevy) · 50k★ | Stop text inputs in this game engine from jumping up and down while typing when a line is taller than the input box ([#26742](https://github.com/bevyengine/bevy/pull/26742)). |
 | [ranaroussi/yfinance](https://github.com/ranaroussi/yfinance) · 26k★ | Drop the empty weekend and overnight rows from 30-minute price history; accept numpy integers and `numpy.datetime64` as start/end dates; accept a tuple or set of symbols in `Tickers` ([#3053](https://github.com/ranaroussi/yfinance/pull/3053), [#3054](https://github.com/ranaroussi/yfinance/pull/3054), [#3055](https://github.com/ranaroussi/yfinance/pull/3055)) |
 | [bokeh/bokeh](https://github.com/bokeh/bokeh) · 20k★ | Fixed reST directives that silently hid sections of the docs; let `ColumnDataSource.patch()` accept NumPy integer indices; make `bokeh serve --show` open and print an `https://` URL when SSL is on, with IPv6 hosts in brackets ([#15795](https://github.com/bokeh/bokeh/pull/15795), [#15818](https://github.com/bokeh/bokeh/pull/15818), [#15819](https://github.com/bokeh/bokeh/pull/15819)) |
 | [chartist-js/chartist](https://github.com/chartist-js/chartist) · 13k★ | New feature: a `legend()` layer that follows the chart's series names and colors, with a small core change agreed with the author so layers can read every series without changing the axes ([#1544](https://github.com/chartist-js/chartist/pull/1544)) |
