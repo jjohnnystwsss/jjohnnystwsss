@@ -85,7 +85,7 @@ I fix bugs and add features in other people's projects, mostly in Python and Typ
 </details>
 
 <details>
-<summary><b>A · Apps line 應用線</b> · 11 stations, 17 merged PRs</summary>
+<summary><b>A · Apps line 應用線</b> · 12 stations, 18 merged PRs</summary>
 
 | Station | What I did |
 |---|---|
@@ -93,6 +93,7 @@ I fix bugs and add features in other people's projects, mostly in Python and Typ
 | [bokeh/bokeh](https://github.com/bokeh/bokeh) · 21k★ ⇄ D | Fixed reST directives that silently hid sections of the docs; let `ColumnDataSource.patch()` accept NumPy integer indices; make `bokeh serve --show` open and print an `https://` URL when SSL is on, with IPv6 hosts in brackets ([#15795](https://github.com/bokeh/bokeh/pull/15795), [#15818](https://github.com/bokeh/bokeh/pull/15818), [#15819](https://github.com/bokeh/bokeh/pull/15819)) |
 | [chartist-js/chartist](https://github.com/chartist-js/chartist) · 13k★ | New feature: a `legend()` layer that follows the chart's series names and colors, with a small core change agreed with the author so layers can read every series without changing the axes ([#1544](https://github.com/chartist-js/chartist/pull/1544)); contributor docs on recording screenshots for a new example ([#1548](https://github.com/chartist-js/chartist/pull/1548)) and a longer timeout for API tests that timed out on CI ([#1549](https://github.com/chartist-js/chartist/pull/1549)) |
 | [dreamhunter2333/cloudflare_temp_email](https://github.com/dreamhunter2333/cloudflare_temp_email) · 12k★ | New feature: split emails larger than the Cloudflare D1 row-size limit into chunks, so this self-hosted temporary-email service stores them instead of failing ([#1258](https://github.com/dreamhunter2333/cloudflare_temp_email/pull/1258)). |
+| [Leantime/leantime](https://github.com/Leantime/leantime) · 12k★ | Make the Kanban board in this project-management app put tasks with no priority or effort in one lane, remember collapsed swimlanes after a reload, and show due-soon and overdue alerts correctly ([#4148](https://github.com/Leantime/leantime/pull/4148)) |
 | [gridstack/gridstack.js](https://github.com/gridstack/gridstack.js) · 9k★ | Fix mirrored drop positions when dragging widgets into right-to-left dashboard grids ([#3471](https://github.com/gridstack/gridstack.js/pull/3471)) |
 | [netalertx/NetAlertX](https://github.com/netalertx/NetAlertX) · 8k★ | Keep dropdown values that contain characters like `&` when a form option is selected, so device settings are no longer lost ([#1880](https://github.com/netalertx/NetAlertX/pull/1880)) |
 | [getfider/fider](https://github.com/getfider/fider) · 5k★ | New feature: `plaintext` and `slack` template functions for this feedback platform's webhooks, so post titles and descriptions reach Slack and other JSON services without broken markup or escaping ([#1787](https://github.com/getfider/fider/pull/1787)) |
