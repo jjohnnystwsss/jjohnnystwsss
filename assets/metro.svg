@@ -1,5 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 760" width="960" height="760" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans TC', Helvetica, Arial, sans-serif" font-size="12">
 <title>Johnny's open-source metro map</title>
+<style>@media (prefers-reduced-motion: reduce) { .moving { display: none } }</style>
 <rect width="960" height="760" fill="#FBFAF6" rx="14"/>
 <text x="40" y="44" font-size="24" font-weight="700" fill="#1F1F1E">Johnny's open-source metro</text>
 <text x="40" y="68" font-size="13" fill="#5F5E5A">66 merged pull requests · 45 stations · 5 lines · 30 under construction · updated 2026-12-12</text>
@@ -11,6 +12,18 @@
 <polyline points="50,470 290,470 420,340 420,250" fill="none" stroke="#0070BD" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
 <polyline points="900,60 660,60 600,120 730,250 730,330 850,450" fill="none" stroke="#8E5BA6" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
 <polyline points="360,545 590,545 730,405 730,330" fill="none" stroke="#F8B61C" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<g class="moving">
+<g><rect x="-13" y="-6" width="26" height="12" rx="6" fill="#fff" stroke="#E3002C" stroke-width="3"/><rect x="-7" y="-2" width="14" height="4" rx="2" fill="#E3002C"/><animateMotion dur="34.9s" begin="-0.0s" repeatCount="indefinite" rotate="auto" path="M50,250 L900,250" keyPoints="0;1;1;0;0" keyTimes="0;0.45;0.5;0.95;1" calcMode="linear"/></g>
+<g><rect x="-13" y="-6" width="26" height="12" rx="6" fill="#fff" stroke="#008659" stroke-width="3"/><rect x="-7" y="-2" width="14" height="4" rx="2" fill="#008659"/><animateMotion dur="38.8s" begin="-3.7s" repeatCount="indefinite" rotate="auto" path="M50,120 L110,120 L240,250 L340,250 L470,120 L900,120" keyPoints="0;1;1;0;0" keyTimes="0;0.45;0.5;0.95;1" calcMode="linear"/></g>
+<g><rect x="-13" y="-6" width="26" height="12" rx="6" fill="#fff" stroke="#0070BD" stroke-width="3"/><rect x="-7" y="-2" width="14" height="4" rx="2" fill="#0070BD"/><animateMotion dur="22.7s" begin="-7.4s" repeatCount="indefinite" rotate="auto" path="M50,470 L290,470 L420,340 L420,250" keyPoints="0;1;1;0;0" keyTimes="0;0.45;0.5;0.95;1" calcMode="linear"/></g>
+<g><rect x="-13" y="-6" width="26" height="12" rx="6" fill="#fff" stroke="#8E5BA6" stroke-width="3"/><rect x="-7" y="-2" width="14" height="4" rx="2" fill="#8E5BA6"/><animateMotion dur="31.6s" begin="-11.1s" repeatCount="indefinite" rotate="auto" path="M900,60 L660,60 L600,120 L730,250 L730,330 L850,450" keyPoints="0;1;1;0;0" keyTimes="0;0.45;0.5;0.95;1" calcMode="linear"/></g>
+<g><rect x="-13" y="-6" width="26" height="12" rx="6" fill="#fff" stroke="#F8B61C" stroke-width="3"/><rect x="-7" y="-2" width="14" height="4" rx="2" fill="#F8B61C"/><animateMotion dur="22.3s" begin="-14.8s" repeatCount="indefinite" rotate="auto" path="M360,545 L590,545 L730,405 L730,330" keyPoints="0;1;1;0;0" keyTimes="0;0.45;0.5;0.95;1" calcMode="linear"/></g>
+</g>
+<g class="moving" fill="none">
+<circle cx="600.0" cy="120.0" r="8" stroke="#008659" stroke-width="2"><animate attributeName="r" values="8;18" dur="2s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.9;0" dur="2s" repeatCount="indefinite"/></circle>
+<circle cx="777.2" cy="250.0" r="8" stroke="#E3002C" stroke-width="2"><animate attributeName="r" values="8;18" dur="2s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.9;0" dur="2s" repeatCount="indefinite"/></circle>
+<circle cx="659.6" cy="60.4" r="8" stroke="#8E5BA6" stroke-width="2"><animate attributeName="r" values="8;18" dur="2s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.9;0" dur="2s" repeatCount="indefinite"/></circle>
+</g>
 <g fill="#2C2C2A">
 <circle cx="129.2" cy="250.0" r="5" fill="#fff" stroke="#E3002C" stroke-width="3"><title>ranaroussi/yfinance: 3 merged PRs, 26,147 stars</title></circle>
 <text x="136.2" y="265.0" transform="rotate(35 136.2 265.0)" font-weight="700">yfinance</text>
