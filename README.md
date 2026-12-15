@@ -13,7 +13,7 @@ I fix bugs and add features in other people's projects, mostly in Python and Typ
 #### Lines
 
 <details>
-<summary><b>F · Finance line 金融量化線</b> · 10 stations, 14 merged PRs</summary>
+<summary><b>F · Finance line 金融量化線</b> · 11 stations, 15 merged PRs</summary>
 
 | Station | What I did |
 |---|---|
@@ -24,6 +24,7 @@ I fix bugs and add features in other people's projects, mostly in Python and Typ
 | [TA-Lib/ta-lib](https://github.com/TA-Lib/ta-lib) · 2k★ ⇄ D | Make ranged indicator calls on the npm package's WASM path copy only the bars they read: a last-bar ATR call over a million bars went from 589 µs to 0.4 µs ([#612](https://github.com/TA-Lib/ta-lib/pull/612)) |
 | [easystats/performance](https://github.com/easystats/performance) · 1k★ | New feature: robust fit indices (scaled chi-square, robust CFI, TLI and RMSEA) for lavaan structural equation models in `model_performance()` and `compare_performance()` ([#1029](https://github.com/easystats/performance/pull/1029)) |
 | [rsheftel/pandas_market_calendars](https://github.com/rsheftel/pandas_market_calendars) · 1k★ ⇄ T | New feature: Taiwan Futures Exchange (TAIFEX) calendars, with the after-hours session counted toward the next trading day ([#536](https://github.com/rsheftel/pandas_market_calendars/pull/536)) |
+| [1200wd/bitcoinlib](https://github.com/1200wd/bitcoinlib) | Make signing in this Bitcoin library keep going over the other inputs and keys when one of them cannot be signed, instead of stopping at the first one ([#540](https://github.com/1200wd/bitcoinlib/pull/540)) |
 | [abstractqqq/polars_ds_extension](https://github.com/abstractqqq/polars_ds_extension) | New feature: quantile regression (`pds.quantile_reg`) in this Polars data-science extension, fitting the median or any other quantile in eager, lazy and grouped queries ([#498](https://github.com/abstractqqq/polars_ds_extension/pull/498)) |
 | [JuliaStats/HypothesisTests.jl](https://github.com/JuliaStats/HypothesisTests.jl) | Print the Augmented Dickey-Fuller critical values as plain numbers, which showed as `adjoint([...])` on Julia 1.12+ ([#406](https://github.com/JuliaStats/HypothesisTests.jl/pull/406)) |
 | [jeffgortmaker/pyblp](https://github.com/jeffgortmaker/pyblp) | New feature: standard errors clustered along two or more dimensions at once (e.g. market and firm) in this demand-estimation package for economists ([#204](https://github.com/jeffgortmaker/pyblp/pull/204)). |
