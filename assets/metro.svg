@@ -3,7 +3,7 @@
 <style>@media (prefers-reduced-motion: reduce) { .moving { display: none } }</style>
 <rect width="960" height="760" fill="#FBFAF6" rx="14"/>
 <text x="40" y="44" font-size="24" font-weight="700" fill="#1F1F1E">Johnny's open-source metro</text>
-<text x="40" y="68" font-size="13" fill="#5F5E5A">67 merged pull requests · 46 stations · 5 lines · 29 under construction · updated 2026-12-13</text>
+<text x="40" y="68" font-size="13" fill="#5F5E5A">68 merged pull requests · 47 stations · 5 lines · 28 under construction · updated 2026-12-16</text>
 <g transform="translate(0 90)">
 <polyline points="50,250 900,250" fill="none" stroke="#E3002C" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
 <polyline points="50,120 110,120 240,250 340,250 470,120 900,120" fill="none" stroke="#008659" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
@@ -20,9 +20,9 @@
 <g><rect x="-13" y="-6" width="26" height="12" rx="6" fill="#fff" stroke="#F8B61C" stroke-width="3"/><rect x="-7" y="-2" width="14" height="4" rx="2" fill="#F8B61C"/><animateMotion dur="22.3s" begin="-14.8s" repeatCount="indefinite" rotate="auto" path="M360,545 L590,545 L730,405 L730,330" keyPoints="0;1;1;0;0" keyTimes="0;0.45;0.5;0.95;1" calcMode="linear"/></g>
 </g>
 <g class="moving" fill="none">
-<circle cx="777.2" cy="250.0" r="8" stroke="#E3002C" stroke-width="2"><animate attributeName="r" values="8;18" dur="2s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.9;0" dur="2s" repeatCount="indefinite"/></circle>
 <circle cx="659.6" cy="60.4" r="8" stroke="#8E5BA6" stroke-width="2"><animate attributeName="r" values="8;18" dur="2s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.9;0" dur="2s" repeatCount="indefinite"/></circle>
 <circle cx="730.0" cy="386.8" r="8" stroke="#F8B61C" stroke-width="2"><animate attributeName="r" values="8;18" dur="2s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.9;0" dur="2s" repeatCount="indefinite"/></circle>
+<circle cx="877.8" cy="250.0" r="8" stroke="#E3002C" stroke-width="2"><animate attributeName="r" values="8;18" dur="2s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.9;0" dur="2s" repeatCount="indefinite"/></circle>
 </g>
 <g fill="#2C2C2A">
 <circle cx="129.2" cy="250.0" r="5" fill="#fff" stroke="#E3002C" stroke-width="3"><title>ranaroussi/yfinance: 3 merged PRs, 26,147 stars</title></circle>
@@ -39,12 +39,14 @@
 <text x="633.7" y="265.0" transform="rotate(35 633.7 265.0)">pyblp</text>
 <circle cx="730" cy="250" r="8" fill="#fff" stroke="#2C2C2A" stroke-width="3"><title>TA-Lib/ta-lib: 1 merged PR, 1,766 stars</title></circle>
 <text x="737.0" y="265.0" transform="rotate(35 737.0 265.0)">ta-lib</text>
-<circle cx="777.2" cy="250.0" r="5" fill="#fff" stroke="#E3002C" stroke-width="3"><title>FinancePy-Org/FinancePy: 2 merged PRs, 3,260 stars</title></circle>
-<text x="784.2" y="265.0" transform="rotate(35 784.2 265.0)">FinancePy</text>
-<circle cx="824.4" cy="250.0" r="5" fill="#fff" stroke="#E3002C" stroke-width="3"><title>JuliaStats/HypothesisTests.jl: 1 merged PR, 327 stars</title></circle>
-<text x="831.4" y="265.0" transform="rotate(35 831.4 265.0)">HypothesisTests.jl</text>
-<circle cx="871.7" cy="250.0" r="5" fill="#fff" stroke="#E3002C" stroke-width="3"><title>easystats/performance: 1 merged PR, 1,162 stars</title></circle>
-<text x="878.7" y="265.0" transform="rotate(35 878.7 265.0)">performance</text>
+<circle cx="767.0" cy="250.0" r="5" fill="#fff" stroke="#E3002C" stroke-width="3"><title>FinancePy-Org/FinancePy: 2 merged PRs, 3,260 stars</title></circle>
+<text x="774.0" y="265.0" transform="rotate(35 774.0 265.0)">FinancePy</text>
+<circle cx="803.9" cy="250.0" r="5" fill="#fff" stroke="#E3002C" stroke-width="3"><title>JuliaStats/HypothesisTests.jl: 1 merged PR, 327 stars</title></circle>
+<text x="810.9" y="265.0" transform="rotate(35 810.9 265.0)">HypothesisTests.jl</text>
+<circle cx="840.9" cy="250.0" r="5" fill="#fff" stroke="#E3002C" stroke-width="3"><title>easystats/performance: 1 merged PR, 1,162 stars</title></circle>
+<text x="847.9" y="265.0" transform="rotate(35 847.9 265.0)">performance</text>
+<circle cx="877.8" cy="250.0" r="5" fill="#fff" stroke="#E3002C" stroke-width="3"><title>1200wd/bitcoinlib: 1 merged PR, 699 stars</title></circle>
+<text x="884.8" y="265.0" transform="rotate(35 884.8 265.0)">bitcoinlib</text>
 <circle cx="118.3" cy="128.3" r="5" fill="#fff" stroke="#008659" stroke-width="3"><title>twikoojs/twikoo: 1 merged PR, 2,321 stars</title></circle>
 <text x="130.3" y="132.3">twikoo</text>
 <circle cx="169.0" cy="179.0" r="5" fill="#fff" stroke="#008659" stroke-width="3"><title>walinejs/waline: 1 merged PR, 3,169 stars</title></circle>
