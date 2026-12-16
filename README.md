@@ -86,7 +86,7 @@ I fix bugs and add features in other people's projects, mostly in Python and Typ
 </details>
 
 <details>
-<summary><b>A · Apps line 應用線</b> · 12 stations, 18 merged PRs</summary>
+<summary><b>A · Apps line 應用線</b> · 13 stations, 19 merged PRs</summary>
 
 | Station | What I did |
 |---|---|
@@ -98,6 +98,7 @@ I fix bugs and add features in other people's projects, mostly in Python and Typ
 | [gridstack/gridstack.js](https://github.com/gridstack/gridstack.js) · 9k★ | Fix mirrored drop positions when dragging widgets into right-to-left dashboard grids ([#3471](https://github.com/gridstack/gridstack.js/pull/3471)) |
 | [netalertx/NetAlertX](https://github.com/netalertx/NetAlertX) · 8k★ | Keep dropdown values that contain characters like `&` when a form option is selected, so device settings are no longer lost ([#1880](https://github.com/netalertx/NetAlertX/pull/1880)) |
 | [getfider/fider](https://github.com/getfider/fider) · 5k★ | New feature: `plaintext` and `slack` template functions for this feedback platform's webhooks, so post titles and descriptions reach Slack and other JSON services without broken markup or escaping ([#1787](https://github.com/getfider/fider/pull/1787)) |
+| [openseadragon/openseadragon](https://github.com/openseadragon/openseadragon) · 4k★ | New feature: `tileSourceOptions` in this zoomable-image viewer, to set options such as the IIIF image quality on tile sources opened from a URL, with a warning when they cannot apply ([#3041](https://github.com/openseadragon/openseadragon/pull/3041)) |
 | [lklynet/aurral](https://github.com/lklynet/aurral) · 3k★ | New feature: the docked player panel resizes from its left edge by mouse or keyboard, like the sidebar; and a TV remote's play/pause, next and previous buttons now control the web player ([#2157](https://github.com/lklynet/aurral/pull/2157), [#2158](https://github.com/lklynet/aurral/pull/2158)) |
 | [maplibre/maputnik](https://github.com/maplibre/maputnik) · 3k★ | New feature: the icon picker in this map-style editor shows a thumbnail next to each sprite name, so you can see an icon before choosing it ([#2359](https://github.com/maplibre/maputnik/pull/2359)) |
 | [cooklang/cookcli](https://github.com/cooklang/cookcli) · 1k★ | Show the recipe source as a link in the web UI for both nested and flat `source` metadata; new feature: recipe notes as their own pages in cooking mode, with links that work there and on the recipe page ([#853](https://github.com/cooklang/cookcli/pull/853), [#855](https://github.com/cooklang/cookcli/pull/855)) |
