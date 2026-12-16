@@ -3,7 +3,7 @@
 <style>@media (prefers-reduced-motion: reduce) { .moving { display: none } }</style>
 <rect width="960" height="760" fill="#FBFAF6" rx="14"/>
 <text x="40" y="44" font-size="24" font-weight="700" fill="#1F1F1E">Johnny's open-source metro</text>
-<text x="40" y="68" font-size="13" fill="#5F5E5A">68 merged pull requests · 47 stations · 5 lines · 28 under construction · updated 2026-12-16</text>
+<text x="40" y="68" font-size="13" fill="#5F5E5A">69 merged pull requests · 48 stations · 5 lines · 27 under construction · updated 2026-12-17</text>
 <g transform="translate(0 90)">
 <polyline points="50,250 900,250" fill="none" stroke="#E3002C" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
 <polyline points="50,120 110,120 240,250 340,250 470,120 900,120" fill="none" stroke="#008659" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
@@ -20,9 +20,9 @@
 <g><rect x="-13" y="-6" width="26" height="12" rx="6" fill="#fff" stroke="#F8B61C" stroke-width="3"/><rect x="-7" y="-2" width="14" height="4" rx="2" fill="#F8B61C"/><animateMotion dur="22.3s" begin="-14.8s" repeatCount="indefinite" rotate="auto" path="M360,545 L590,545 L730,405 L730,330" keyPoints="0;1;1;0;0" keyTimes="0;0.45;0.5;0.95;1" calcMode="linear"/></g>
 </g>
 <g class="moving" fill="none">
-<circle cx="659.6" cy="60.4" r="8" stroke="#8E5BA6" stroke-width="2"><animate attributeName="r" values="8;18" dur="2s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.9;0" dur="2s" repeatCount="indefinite"/></circle>
-<circle cx="730.0" cy="386.8" r="8" stroke="#F8B61C" stroke-width="2"><animate attributeName="r" values="8;18" dur="2s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.9;0" dur="2s" repeatCount="indefinite"/></circle>
+<circle cx="730.0" cy="382.6" r="8" stroke="#F8B61C" stroke-width="2"><animate attributeName="r" values="8;18" dur="2s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.9;0" dur="2s" repeatCount="indefinite"/></circle>
 <circle cx="877.8" cy="250.0" r="8" stroke="#E3002C" stroke-width="2"><animate attributeName="r" values="8;18" dur="2s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.9;0" dur="2s" repeatCount="indefinite"/></circle>
+<circle cx="547.7" cy="545.0" r="8" stroke="#F8B61C" stroke-width="2"><animate attributeName="r" values="8;18" dur="2s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.9;0" dur="2s" repeatCount="indefinite"/></circle>
 </g>
 <g fill="#2C2C2A">
 <circle cx="129.2" cy="250.0" r="5" fill="#fff" stroke="#E3002C" stroke-width="3"><title>ranaroussi/yfinance: 3 merged PRs, 26,147 stars</title></circle>
@@ -97,28 +97,30 @@
 <text x="808.7" y="400.7">trafilatura</text>
 <circle cx="830.0" cy="430.0" r="5" fill="#fff" stroke="#8E5BA6" stroke-width="3"><title>cooklang/cooklang-rs: 1 merged PR, 129 stars</title></circle>
 <text x="842.0" y="434.0">cooklang-rs</text>
-<circle cx="400.6" cy="545.0" r="5" fill="#fff" stroke="#F8B61C" stroke-width="3"><title>bevyengine/bevy: 1 merged PR, 50,376 stars</title></circle>
-<text x="407.6" y="560.0" transform="rotate(35 407.6 560.0)" font-weight="700">bevy</text>
-<circle cx="441.1" cy="545.0" r="5" fill="#fff" stroke="#F8B61C" stroke-width="3"><title>chartist-js/chartist: 3 merged PRs, 13,468 stars</title></circle>
-<text x="448.1" y="560.0" transform="rotate(35 448.1 560.0)" font-weight="700">chartist</text>
-<circle cx="481.7" cy="545.0" r="5" fill="#fff" stroke="#F8B61C" stroke-width="3"><title>gridstack/gridstack.js: 1 merged PR, 9,269 stars</title></circle>
-<text x="488.7" y="560.0" transform="rotate(35 488.7 560.0)">gridstack.js</text>
-<circle cx="522.3" cy="545.0" r="5" fill="#fff" stroke="#F8B61C" stroke-width="3"><title>maplibre/maputnik: 1 merged PR, 2,679 stars</title></circle>
-<text x="529.3" y="560.0" transform="rotate(35 529.3 560.0)">maputnik</text>
-<circle cx="562.8" cy="545.0" r="5" fill="#fff" stroke="#F8B61C" stroke-width="3"><title>lklynet/aurral: 2 merged PRs, 2,792 stars</title></circle>
-<text x="569.8" y="560.0" transform="rotate(35 569.8 560.0)">aurral</text>
-<circle cx="599.5" cy="535.5" r="5" fill="#fff" stroke="#F8B61C" stroke-width="3"><title>dreamhunter2333/cloudflare_temp_email: 1 merged PR, 12,228 stars</title></circle>
-<text x="611.5" y="539.5" font-weight="700">cloudflare_temp_email</text>
-<circle cx="628.1" cy="506.9" r="5" fill="#fff" stroke="#F8B61C" stroke-width="3"><title>netalertx/NetAlertX: 1 merged PR, 7,512 stars</title></circle>
-<text x="640.1" y="510.9">NetAlertX</text>
-<circle cx="656.8" cy="478.2" r="5" fill="#fff" stroke="#F8B61C" stroke-width="3"><title>getfider/fider: 1 merged PR, 4,678 stars</title></circle>
-<text x="668.8" y="482.2">fider</text>
-<circle cx="685.5" cy="449.5" r="5" fill="#fff" stroke="#F8B61C" stroke-width="3"><title>freelawproject/courtlistener: 1 merged PR, 1,088 stars</title></circle>
-<text x="697.5" y="453.5">courtlistener</text>
-<circle cx="714.2" cy="420.8" r="5" fill="#fff" stroke="#F8B61C" stroke-width="3"><title>cooklang/cookcli: 2 merged PRs, 1,469 stars</title></circle>
-<text x="726.2" y="424.8">cookcli</text>
-<circle cx="730.0" cy="386.8" r="5" fill="#fff" stroke="#F8B61C" stroke-width="3"><title>Leantime/leantime: 1 merged PR, 12,216 stars</title></circle>
-<text x="742.0" y="390.8" font-weight="700">leantime</text>
+<circle cx="397.5" cy="545.0" r="5" fill="#fff" stroke="#F8B61C" stroke-width="3"><title>bevyengine/bevy: 1 merged PR, 50,376 stars</title></circle>
+<text x="404.5" y="560.0" transform="rotate(35 404.5 560.0)" font-weight="700">bevy</text>
+<circle cx="435.1" cy="545.0" r="5" fill="#fff" stroke="#F8B61C" stroke-width="3"><title>chartist-js/chartist: 3 merged PRs, 13,468 stars</title></circle>
+<text x="442.1" y="560.0" transform="rotate(35 442.1 560.0)" font-weight="700">chartist</text>
+<circle cx="472.6" cy="545.0" r="5" fill="#fff" stroke="#F8B61C" stroke-width="3"><title>gridstack/gridstack.js: 1 merged PR, 9,269 stars</title></circle>
+<text x="479.6" y="560.0" transform="rotate(35 479.6 560.0)">gridstack.js</text>
+<circle cx="510.1" cy="545.0" r="5" fill="#fff" stroke="#F8B61C" stroke-width="3"><title>maplibre/maputnik: 1 merged PR, 2,679 stars</title></circle>
+<text x="517.1" y="560.0" transform="rotate(35 517.1 560.0)">maputnik</text>
+<circle cx="547.7" cy="545.0" r="5" fill="#fff" stroke="#F8B61C" stroke-width="3"><title>openseadragon/openseadragon: 1 merged PR, 3,549 stars</title></circle>
+<text x="554.7" y="560.0" transform="rotate(35 554.7 560.0)">openseadragon</text>
+<circle cx="585.2" cy="545.0" r="5" fill="#fff" stroke="#F8B61C" stroke-width="3"><title>lklynet/aurral: 2 merged PRs, 2,792 stars</title></circle>
+<text x="592.2" y="560.0" transform="rotate(35 592.2 560.0)">aurral</text>
+<circle cx="613.2" cy="521.8" r="5" fill="#fff" stroke="#F8B61C" stroke-width="3"><title>dreamhunter2333/cloudflare_temp_email: 1 merged PR, 12,228 stars</title></circle>
+<text x="625.2" y="525.8" font-weight="700">cloudflare_temp_email</text>
+<circle cx="639.7" cy="495.3" r="5" fill="#fff" stroke="#F8B61C" stroke-width="3"><title>netalertx/NetAlertX: 1 merged PR, 7,512 stars</title></circle>
+<text x="651.7" y="499.3">NetAlertX</text>
+<circle cx="666.2" cy="468.8" r="5" fill="#fff" stroke="#F8B61C" stroke-width="3"><title>getfider/fider: 1 merged PR, 4,678 stars</title></circle>
+<text x="678.2" y="472.8">fider</text>
+<circle cx="692.8" cy="442.2" r="5" fill="#fff" stroke="#F8B61C" stroke-width="3"><title>freelawproject/courtlistener: 1 merged PR, 1,088 stars</title></circle>
+<text x="704.8" y="446.2">courtlistener</text>
+<circle cx="719.3" cy="415.7" r="5" fill="#fff" stroke="#F8B61C" stroke-width="3"><title>cooklang/cookcli: 2 merged PRs, 1,469 stars</title></circle>
+<text x="731.3" y="419.7">cookcli</text>
+<circle cx="730.0" cy="382.6" r="5" fill="#fff" stroke="#F8B61C" stroke-width="3"><title>Leantime/leantime: 1 merged PR, 12,216 stars</title></circle>
+<text x="742.0" y="386.6" font-weight="700">leantime</text>
 </g></g>
 <rect x="40" y="705" width="26" height="16" rx="8" fill="#E3002C"/>
 <text x="53" y="717" font-size="11" font-weight="700" fill="#fff" text-anchor="middle">F</text>
