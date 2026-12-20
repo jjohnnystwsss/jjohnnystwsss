@@ -13,7 +13,7 @@ I fix bugs and add features in other people's projects, mostly in Python and Typ
 #### Lines
 
 <details>
-<summary><b>F · Finance line 金融量化線</b> · 11 stations, 15 merged PRs</summary>
+<summary><b>F · Finance line 金融量化線</b> · 12 stations, 16 merged PRs</summary>
 
 | Station | What I did |
 |---|---|
@@ -26,6 +26,7 @@ I fix bugs and add features in other people's projects, mostly in Python and Typ
 | [rsheftel/pandas_market_calendars](https://github.com/rsheftel/pandas_market_calendars) · 1k★ ⇄ T | New feature: Taiwan Futures Exchange (TAIFEX) calendars, with the after-hours session counted toward the next trading day ([#536](https://github.com/rsheftel/pandas_market_calendars/pull/536)) |
 | [1200wd/bitcoinlib](https://github.com/1200wd/bitcoinlib) | Make signing in this Bitcoin library keep going over the other inputs and keys when one of them cannot be signed, instead of stopping at the first one ([#540](https://github.com/1200wd/bitcoinlib/pull/540)) |
 | [abstractqqq/polars_ds_extension](https://github.com/abstractqqq/polars_ds_extension) | New feature: quantile regression (`pds.quantile_reg`) in this Polars data-science extension, fitting the median or any other quantile in eager, lazy and grouped queries ([#498](https://github.com/abstractqqq/polars_ds_extension/pull/498)) |
+| [py-econometrics/pyfixest](https://github.com/py-econometrics/pyfixest) | Let the Romano-Wolf and Westfall-Young corrections use randomization inference with more draws than there are cluster sign combinations, which used to raise an error in this fixed-effects regression package ([#2255](https://github.com/py-econometrics/pyfixest/pull/2255)) |
 | [JuliaStats/HypothesisTests.jl](https://github.com/JuliaStats/HypothesisTests.jl) | Print the Augmented Dickey-Fuller critical values as plain numbers, which showed as `adjoint([...])` on Julia 1.12+ ([#406](https://github.com/JuliaStats/HypothesisTests.jl/pull/406)) |
 | [jeffgortmaker/pyblp](https://github.com/jeffgortmaker/pyblp) | New feature: standard errors clustered along two or more dimensions at once (e.g. market and firm) in this demand-estimation package for economists ([#204](https://github.com/jeffgortmaker/pyblp/pull/204)). |
 
@@ -47,7 +48,7 @@ I fix bugs and add features in other people's projects, mostly in Python and Typ
 </details>
 
 <details>
-<summary><b>S · Science line 科學線</b> · 11 stations, 15 merged PRs</summary>
+<summary><b>S · Science line 科學線</b> · 12 stations, 16 merged PRs</summary>
 
 | Station | What I did |
 |---|---|
@@ -57,6 +58,7 @@ I fix bugs and add features in other people's projects, mostly in Python and Typ
 | [c2g-dev/city2graph](https://github.com/c2g-dev/city2graph) · 2k★ | New feature: fill missing stop times between known times when building transit OD pairs and summary graphs from GTFS ([#309](https://github.com/c2g-dev/city2graph/pull/309)) |
 | [optiland/optiland](https://github.com/optiland/optiland) · 1k★ | Read CODE V central obscurations correctly so lens files round-trip; stop Latin-1 Zemax files from importing some surfaces twice ([#1206](https://github.com/optiland/optiland/pull/1206), [#1214](https://github.com/optiland/optiland/pull/1214)) |
 | [rism-digital/verovio](https://github.com/rism-digital/verovio) · 1k★ | Fix back-to-back repeat endings in the music-notation engine: expanding repeats for MIDI and timemap output crashed or played notes in the wrong order ([#4593](https://github.com/rism-digital/verovio/pull/4593)) |
+| [jamovi/jamovi](https://github.com/jamovi/jamovi) | New feature: open and import Apache Parquet files in this statistical spreadsheet, keeping categories, dates and missing values ([#1919](https://github.com/jamovi/jamovi/pull/1919)) |
 | [mdshw5/pyfaidx](https://github.com/mdshw5/pyfaidx) | FASTA long names with CRLF / comments, BGZF files over 64 KiB, and tests for editing CRLF files in place ([#255](https://github.com/mdshw5/pyfaidx/pull/255), [#256](https://github.com/mdshw5/pyfaidx/pull/256), [#257](https://github.com/mdshw5/pyfaidx/pull/257)) |
 | [ros-tooling/generate_parameter_library](https://github.com/ros-tooling/generate_parameter_library) | New feature: a `type: enum` for ROS 2 parameters, generating C++ and Python enums with validation from the YAML schema ([#446](https://github.com/ros-tooling/generate_parameter_library/pull/446)) |
 | [GalSim-developers/GalSim](https://github.com/GalSim-developers/GalSim) | Skip a redundant copy when the random-number generators fill NumPy arrays in place, used in astronomical image simulations ([#1381](https://github.com/GalSim-developers/GalSim/pull/1381)) |
@@ -90,7 +92,7 @@ I fix bugs and add features in other people's projects, mostly in Python and Typ
 
 | Station | What I did |
 |---|---|
-| [bevyengine/bevy](https://github.com/bevyengine/bevy) · 50k★ | Stop text inputs in this game engine from jumping up and down while typing when a line is taller than the input box ([#26742](https://github.com/bevyengine/bevy/pull/26742)). |
+| [bevyengine/bevy](https://github.com/bevyengine/bevy) · 51k★ | Stop text inputs in this game engine from jumping up and down while typing when a line is taller than the input box ([#26742](https://github.com/bevyengine/bevy/pull/26742)). |
 | [bokeh/bokeh](https://github.com/bokeh/bokeh) · 21k★ ⇄ D | Fixed reST directives that silently hid sections of the docs; let `ColumnDataSource.patch()` accept NumPy integer indices; make `bokeh serve --show` open and print an `https://` URL when SSL is on, with IPv6 hosts in brackets ([#15795](https://github.com/bokeh/bokeh/pull/15795), [#15818](https://github.com/bokeh/bokeh/pull/15818), [#15819](https://github.com/bokeh/bokeh/pull/15819)) |
 | [chartist-js/chartist](https://github.com/chartist-js/chartist) · 13k★ | New feature: a `legend()` layer that follows the chart's series names and colors, with a small core change agreed with the author so layers can read every series without changing the axes ([#1544](https://github.com/chartist-js/chartist/pull/1544)); contributor docs on recording screenshots for a new example ([#1548](https://github.com/chartist-js/chartist/pull/1548)) and a longer timeout for API tests that timed out on CI ([#1549](https://github.com/chartist-js/chartist/pull/1549)) |
 | [dreamhunter2333/cloudflare_temp_email](https://github.com/dreamhunter2333/cloudflare_temp_email) · 12k★ | New feature: split emails larger than the Cloudflare D1 row-size limit into chunks, so this self-hosted temporary-email service stores them instead of failing ([#1258](https://github.com/dreamhunter2333/cloudflare_temp_email/pull/1258)). |
