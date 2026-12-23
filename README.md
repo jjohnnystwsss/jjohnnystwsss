@@ -33,7 +33,7 @@ I fix bugs and add features in other people's projects, mostly in Python and Typ
 </details>
 
 <details>
-<summary><b>T · Taiwan line 台灣線</b> · 7 stations, 8 merged PRs</summary>
+<summary><b>T · Taiwan line 台灣線</b> · 8 stations, 9 merged PRs</summary>
 
 | Station | What I did |
 |---|---|
@@ -42,6 +42,7 @@ I fix bugs and add features in other people's projects, mostly in Python and Typ
 | [walinejs/waline](https://github.com/walinejs/waline) · 3k★ | New feature: sort comment threads by popularity in this blog comment system ([#4035](https://github.com/walinejs/waline/pull/4035)) |
 | [FinMind/FinMind](https://github.com/FinMind/FinMind) · 3k★ ⇄ F | Size candlestick-chart subplots evenly when all indicator panels are on, so they no longer squeeze together ([#491](https://github.com/FinMind/FinMind/pull/491)) |
 | [twikoojs/twikoo](https://github.com/twikoojs/twikoo) · 2k★ | New feature: an opt-in API in this blog comment system that returns the site-wide comment count, off by default so site owners decide whether to show it ([#1281](https://github.com/twikoojs/twikoo/pull/1281)) |
+| [yutto-dev/yutto](https://github.com/yutto-dev/yutto) · 2k★ | Fix video downloads in this Bilibili downloader where the unsigned video-info API returned HTTP 412, by switching to the WBI-signed endpoint the website uses ([#916](https://github.com/yutto-dev/yutto/pull/916)) |
 | [commenthol/date-holidays](https://github.com/commenthol/date-holidays) · 1k★ | Bring Taiwan's public holidays in line with the official government calendars for 2017–2027: weekend substitute days, the Children's Day / Tomb Sweeping Day clash, and the holidays added by the 2025 act ([#734](https://github.com/commenthol/date-holidays/pull/734)) |
 | [rsheftel/pandas_market_calendars](https://github.com/rsheftel/pandas_market_calendars) · 1k★ ⇄ F | New feature: Taiwan Futures Exchange (TAIFEX) calendars, with the after-hours session counted toward the next trading day ([#536](https://github.com/rsheftel/pandas_market_calendars/pull/536)) |
 
