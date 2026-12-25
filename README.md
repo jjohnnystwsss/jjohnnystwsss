@@ -13,12 +13,13 @@ I fix bugs and add features in other people's projects, mostly in Python and Typ
 #### Lines
 
 <details>
-<summary><b>F · Finance line 金融量化線</b> · 12 stations, 16 merged PRs</summary>
+<summary><b>F · Finance line 金融量化線</b> · 13 stations, 17 merged PRs</summary>
 
 | Station | What I did |
 |---|---|
 | [ranaroussi/yfinance](https://github.com/ranaroussi/yfinance) · 26k★ | Drop the empty weekend and overnight rows from 30-minute price history; accept numpy integers and `numpy.datetime64` as start/end dates; accept a tuple or set of symbols in `Tickers` ([#3053](https://github.com/ranaroussi/yfinance/pull/3053), [#3054](https://github.com/ranaroussi/yfinance/pull/3054), [#3055](https://github.com/ranaroussi/yfinance/pull/3055)) |
 | [statsmodels/statsmodels](https://github.com/statsmodels/statsmodels) · 12k★ ⇄ S | New feature: preliminary ARMA estimation with the innovations algorithm, so `ARIMA.fit(method="innovations")` also works with AR terms; `innovations()` now honors `demean=False` ([#11229](https://github.com/statsmodels/statsmodels/pull/11229), [#11235](https://github.com/statsmodels/statsmodels/pull/11235)) |
+| [wealthfolio/wealthfolio](https://github.com/wealthfolio/wealthfolio) · 10k★ | Count new crypto prices in the current total of this local-first investment tracker as soon as the UTC day starts; in time zones behind UTC, they were ignored until local midnight ([#3159](https://github.com/wealthfolio/wealthfolio/pull/3159)) |
 | [FinancePy-Org/FinancePy](https://github.com/FinancePy-Org/FinancePy) · 3k★ | New feature: fit interest-rate models to market option prices, with a general calibration framework and Hull-White as the first model ([#500](https://github.com/FinancePy-Org/FinancePy/pull/500)); price autocallable and Phoenix structured notes ([#504](https://github.com/FinancePy-Org/FinancePy/pull/504)). |
 | [FinMind/FinMind](https://github.com/FinMind/FinMind) · 3k★ ⇄ T | Size candlestick-chart subplots evenly when all indicator panels are on, so they no longer squeeze together ([#491](https://github.com/FinMind/FinMind/pull/491)) |
 | [TA-Lib/ta-lib](https://github.com/TA-Lib/ta-lib) · 2k★ ⇄ D | Make ranged indicator calls on the npm package's WASM path copy only the bars they read: a last-bar ATR call over a million bars went from 589 µs to 0.4 µs ([#612](https://github.com/TA-Lib/ta-lib/pull/612)) |
