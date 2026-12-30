@@ -3,7 +3,7 @@
 <style>@media (prefers-reduced-motion: reduce) { .moving { display: none } }</style>
 <rect width="960" height="760" fill="#FBFAF6" rx="14"/>
 <text x="40" y="44" font-size="24" font-weight="700" fill="#1F1F1E">Johnny's open-source metro</text>
-<text x="40" y="68" font-size="13" fill="#5F5E5A">78 merged pull requests · 54 stations · 5 lines · 32 under construction · updated 2026-12-30</text>
+<text x="40" y="68" font-size="13" fill="#5F5E5A">79 merged pull requests · 54 stations · 5 lines · 31 under construction · updated 2026-12-31</text>
 <g transform="translate(0 90)">
 <polyline points="50,250 900,250" fill="none" stroke="#E3002C" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
 <polyline points="50,120 110,120 240,250 340,250 470,120 900,120" fill="none" stroke="#008659" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
@@ -21,19 +21,19 @@
 </g>
 <g class="moving" fill="none">
 <circle cx="626.7" cy="250.0" r="8" stroke="#E3002C" stroke-width="2"><animate attributeName="r" values="8;18" dur="2s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.9;0" dur="2s" repeatCount="indefinite"/></circle>
-<circle cx="767.0" cy="250.0" r="8" stroke="#E3002C" stroke-width="2"><animate attributeName="r" values="8;18" dur="2s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.9;0" dur="2s" repeatCount="indefinite"/></circle>
 <circle cx="575.0" cy="250.0" r="8" stroke="#E3002C" stroke-width="2"><animate attributeName="r" values="8;18" dur="2s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.9;0" dur="2s" repeatCount="indefinite"/></circle>
+<circle cx="767.0" cy="250.0" r="8" stroke="#E3002C" stroke-width="2"><animate attributeName="r" values="8;18" dur="2s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.9;0" dur="2s" repeatCount="indefinite"/></circle>
 </g>
 <g fill="#2C2C2A">
-<circle cx="105.9" cy="250.0" r="5" fill="#fff" stroke="#E3002C" stroke-width="3"><title>ranaroussi/yfinance: 3 merged PRs, 26,299 stars</title></circle>
+<circle cx="105.9" cy="250.0" r="5" fill="#fff" stroke="#E3002C" stroke-width="3"><title>ranaroussi/yfinance: 3 merged PRs, 26,301 stars</title></circle>
 <text x="112.9" y="265.0" transform="rotate(35 112.9 265.0)" font-weight="700">yfinance</text>
-<circle cx="161.8" cy="250.0" r="5" fill="#fff" stroke="#E3002C" stroke-width="3"><title>wealthfolio/wealthfolio: 1 merged PR, 10,121 stars</title></circle>
+<circle cx="161.8" cy="250.0" r="5" fill="#fff" stroke="#E3002C" stroke-width="3"><title>wealthfolio/wealthfolio: 1 merged PR, 10,126 stars</title></circle>
 <text x="168.8" y="265.0" transform="rotate(35 168.8 265.0)" font-weight="700">wealthfolio</text>
 <circle cx="240" cy="250" r="8" fill="#fff" stroke="#2C2C2A" stroke-width="3"><title>FinMind/FinMind: 1 merged PR, 2,990 stars</title></circle>
 <text x="247.0" y="265.0" transform="rotate(35 247.0 265.0)">FinMind</text>
 <circle cx="340" cy="250" r="8" fill="#fff" stroke="#2C2C2A" stroke-width="3"><title>rsheftel/pandas_market_calendars: 1 merged PR, 1,028 stars</title></circle>
 <text x="333.0" y="240.0" text-anchor="end" transform="rotate(35 333.0 240.0)">pandas_market_calendars</text>
-<circle cx="420" cy="250" r="8" fill="#fff" stroke="#2C2C2A" stroke-width="3"><title>statsmodels/statsmodels: 2 merged PRs, 11,853 stars</title></circle>
+<circle cx="420" cy="250" r="8" fill="#fff" stroke="#2C2C2A" stroke-width="3"><title>statsmodels/statsmodels: 2 merged PRs, 11,855 stars</title></circle>
 <text x="427.0" y="265.0" transform="rotate(35 427.0 265.0)" font-weight="700">statsmodels</text>
 <circle cx="471.7" cy="250.0" r="5" fill="#fff" stroke="#E3002C" stroke-width="3"><title>abstractqqq/polars_ds_extension: 1 merged PR, 665 stars</title></circle>
 <text x="478.7" y="265.0" transform="rotate(35 478.7 265.0)">polars_ds_extension</text>
@@ -47,21 +47,21 @@
 <text x="685.3" y="265.0" transform="rotate(35 685.3 265.0)">pyblp</text>
 <circle cx="730" cy="250" r="8" fill="#fff" stroke="#2C2C2A" stroke-width="3"><title>TA-Lib/ta-lib: 1 merged PR, 1,799 stars</title></circle>
 <text x="737.0" y="265.0" transform="rotate(35 737.0 265.0)">ta-lib</text>
-<circle cx="767.0" cy="250.0" r="5" fill="#fff" stroke="#E3002C" stroke-width="3"><title>FinancePy-Org/FinancePy: 4 merged PRs, 3,307 stars</title></circle>
+<circle cx="767.0" cy="250.0" r="5" fill="#fff" stroke="#E3002C" stroke-width="3"><title>FinancePy-Org/FinancePy: 5 merged PRs, 3,308 stars</title></circle>
 <text x="774.0" y="265.0" transform="rotate(35 774.0 265.0)">FinancePy</text>
 <circle cx="803.9" cy="250.0" r="5" fill="#fff" stroke="#E3002C" stroke-width="3"><title>JuliaStats/HypothesisTests.jl: 1 merged PR, 327 stars</title></circle>
 <text x="810.9" y="265.0" transform="rotate(35 810.9 265.0)">HypothesisTests.jl</text>
 <circle cx="840.9" cy="250.0" r="5" fill="#fff" stroke="#E3002C" stroke-width="3"><title>easystats/performance: 1 merged PR, 1,160 stars</title></circle>
 <text x="847.9" y="265.0" transform="rotate(35 847.9 265.0)">performance</text>
-<circle cx="877.8" cy="250.0" r="5" fill="#fff" stroke="#E3002C" stroke-width="3"><title>1200wd/bitcoinlib: 1 merged PR, 699 stars</title></circle>
+<circle cx="877.8" cy="250.0" r="5" fill="#fff" stroke="#E3002C" stroke-width="3"><title>1200wd/bitcoinlib: 1 merged PR, 698 stars</title></circle>
 <text x="884.8" y="265.0" transform="rotate(35 884.8 265.0)">bitcoinlib</text>
 <circle cx="118.3" cy="128.3" r="5" fill="#fff" stroke="#008659" stroke-width="3"><title>twikoojs/twikoo: 1 merged PR, 2,320 stars</title></circle>
 <text x="130.3" y="132.3">twikoo</text>
 <circle cx="169.0" cy="179.0" r="5" fill="#fff" stroke="#008659" stroke-width="3"><title>walinejs/waline: 1 merged PR, 3,178 stars</title></circle>
 <text x="181.0" y="183.0">waline</text>
-<circle cx="600" cy="120" r="8" fill="#fff" stroke="#2C2C2A" stroke-width="3"><title>WenyuChiou/awesome-agentic-ai-zh: 2 merged PRs, 9,430 stars</title></circle>
+<circle cx="600" cy="120" r="8" fill="#fff" stroke="#2C2C2A" stroke-width="3"><title>WenyuChiou/awesome-agentic-ai-zh: 2 merged PRs, 9,431 stars</title></circle>
 <text x="593.0" y="110.0" text-anchor="end" transform="rotate(35 593.0 110.0)">awesome-agentic-ai-zh</text>
-<circle cx="683.3" cy="120.0" r="5" fill="#fff" stroke="#008659" stroke-width="3"><title>BYVoid/OpenCC: 1 merged PR, 10,197 stars</title></circle>
+<circle cx="683.3" cy="120.0" r="5" fill="#fff" stroke="#008659" stroke-width="3"><title>BYVoid/OpenCC: 1 merged PR, 10,196 stars</title></circle>
 <text x="690.3" y="135.0" transform="rotate(35 690.3 135.0)" font-weight="700">OpenCC</text>
 <circle cx="766.7" cy="120.0" r="5" fill="#fff" stroke="#008659" stroke-width="3"><title>yutto-dev/yutto: 1 merged PR, 2,229 stars</title></circle>
 <text x="773.7" y="135.0" transform="rotate(35 773.7 135.0)">yutto</text>
@@ -77,7 +77,7 @@
 <text x="222.8" y="485.0" transform="rotate(35 222.8 485.0)">pdb2pqr</text>
 <circle cx="257.2" cy="470.0" r="5" fill="#fff" stroke="#0070BD" stroke-width="3"><title>mdshw5/pyfaidx: 3 merged PRs, 490 stars</title></circle>
 <text x="264.2" y="485.0" transform="rotate(35 264.2 485.0)">pyfaidx</text>
-<circle cx="296.1" cy="463.9" r="5" fill="#fff" stroke="#0070BD" stroke-width="3"><title>optiland/optiland: 2 merged PRs, 1,222 stars</title></circle>
+<circle cx="296.1" cy="463.9" r="5" fill="#fff" stroke="#0070BD" stroke-width="3"><title>optiland/optiland: 2 merged PRs, 1,224 stars</title></circle>
 <text x="308.1" y="467.9">optiland</text>
 <circle cx="325.4" cy="434.6" r="5" fill="#fff" stroke="#0070BD" stroke-width="3"><title>c2g-dev/city2graph: 1 merged PR, 2,118 stars</title></circle>
 <text x="337.4" y="438.6">city2graph</text>
@@ -99,7 +99,7 @@
 <text x="666.6" y="50.4" transform="rotate(-35 666.6 50.4)" font-weight="700">es-toolkit</text>
 <circle cx="643.3" cy="163.3" r="5" fill="#fff" stroke="#8E5BA6" stroke-width="3"><title>analogjs/analog: 3 merged PRs, 3,231 stars</title></circle>
 <text x="655.3" y="167.3">analog</text>
-<circle cx="686.7" cy="206.7" r="5" fill="#fff" stroke="#8E5BA6" stroke-width="3"><title>boxed/mutmut: 1 merged PR, 1,673 stars</title></circle>
+<circle cx="686.7" cy="206.7" r="5" fill="#fff" stroke="#8E5BA6" stroke-width="3"><title>boxed/mutmut: 1 merged PR, 1,674 stars</title></circle>
 <text x="698.7" y="210.7">mutmut</text>
 <circle cx="730" cy="330" r="8" fill="#fff" stroke="#2C2C2A" stroke-width="3"><title>bokeh/bokeh: 3 merged PRs, 20,513 stars</title></circle>
 <text x="742.0" y="334.0" font-weight="700">bokeh</text>
@@ -109,29 +109,29 @@
 <text x="808.7" y="400.7">trafilatura</text>
 <circle cx="830.0" cy="430.0" r="5" fill="#fff" stroke="#8E5BA6" stroke-width="3"><title>cooklang/cooklang-rs: 1 merged PR, 130 stars</title></circle>
 <text x="842.0" y="434.0">cooklang-rs</text>
-<circle cx="397.5" cy="545.0" r="5" fill="#fff" stroke="#F8B61C" stroke-width="3"><title>bevyengine/bevy: 1 merged PR, 51,003 stars</title></circle>
+<circle cx="397.5" cy="545.0" r="5" fill="#fff" stroke="#F8B61C" stroke-width="3"><title>bevyengine/bevy: 1 merged PR, 51,007 stars</title></circle>
 <text x="404.5" y="560.0" transform="rotate(35 404.5 560.0)" font-weight="700">bevy</text>
-<circle cx="435.1" cy="545.0" r="5" fill="#fff" stroke="#F8B61C" stroke-width="3"><title>chartist-js/chartist: 3 merged PRs, 13,471 stars</title></circle>
+<circle cx="435.1" cy="545.0" r="5" fill="#fff" stroke="#F8B61C" stroke-width="3"><title>chartist-js/chartist: 3 merged PRs, 13,472 stars</title></circle>
 <text x="442.1" y="560.0" transform="rotate(35 442.1 560.0)" font-weight="700">chartist</text>
-<circle cx="472.6" cy="545.0" r="5" fill="#fff" stroke="#F8B61C" stroke-width="3"><title>gridstack/gridstack.js: 1 merged PR, 9,338 stars</title></circle>
+<circle cx="472.6" cy="545.0" r="5" fill="#fff" stroke="#F8B61C" stroke-width="3"><title>gridstack/gridstack.js: 1 merged PR, 9,344 stars</title></circle>
 <text x="479.6" y="560.0" transform="rotate(35 479.6 560.0)">gridstack.js</text>
 <circle cx="510.1" cy="545.0" r="5" fill="#fff" stroke="#F8B61C" stroke-width="3"><title>maplibre/maputnik: 1 merged PR, 2,686 stars</title></circle>
 <text x="517.1" y="560.0" transform="rotate(35 517.1 560.0)">maputnik</text>
 <circle cx="547.7" cy="545.0" r="5" fill="#fff" stroke="#F8B61C" stroke-width="3"><title>openseadragon/openseadragon: 1 merged PR, 3,555 stars</title></circle>
 <text x="554.7" y="560.0" transform="rotate(35 554.7 560.0)">openseadragon</text>
-<circle cx="585.2" cy="545.0" r="5" fill="#fff" stroke="#F8B61C" stroke-width="3"><title>lklynet/aurral: 2 merged PRs, 2,989 stars</title></circle>
+<circle cx="585.2" cy="545.0" r="5" fill="#fff" stroke="#F8B61C" stroke-width="3"><title>lklynet/aurral: 2 merged PRs, 2,997 stars</title></circle>
 <text x="592.2" y="560.0" transform="rotate(35 592.2 560.0)">aurral</text>
-<circle cx="613.2" cy="521.8" r="5" fill="#fff" stroke="#F8B61C" stroke-width="3"><title>dreamhunter2333/cloudflare_temp_email: 1 merged PR, 12,332 stars</title></circle>
+<circle cx="613.2" cy="521.8" r="5" fill="#fff" stroke="#F8B61C" stroke-width="3"><title>dreamhunter2333/cloudflare_temp_email: 1 merged PR, 12,333 stars</title></circle>
 <text x="625.2" y="525.8" font-weight="700">cloudflare_temp_email</text>
-<circle cx="639.7" cy="495.3" r="5" fill="#fff" stroke="#F8B61C" stroke-width="3"><title>netalertx/NetAlertX: 1 merged PR, 7,571 stars</title></circle>
+<circle cx="639.7" cy="495.3" r="5" fill="#fff" stroke="#F8B61C" stroke-width="3"><title>netalertx/NetAlertX: 1 merged PR, 7,573 stars</title></circle>
 <text x="651.7" y="499.3">NetAlertX</text>
 <circle cx="666.2" cy="468.8" r="5" fill="#fff" stroke="#F8B61C" stroke-width="3"><title>getfider/fider: 1 merged PR, 4,698 stars</title></circle>
 <text x="678.2" y="472.8">fider</text>
-<circle cx="692.8" cy="442.2" r="5" fill="#fff" stroke="#F8B61C" stroke-width="3"><title>freelawproject/courtlistener: 1 merged PR, 1,103 stars</title></circle>
+<circle cx="692.8" cy="442.2" r="5" fill="#fff" stroke="#F8B61C" stroke-width="3"><title>freelawproject/courtlistener: 1 merged PR, 1,104 stars</title></circle>
 <text x="704.8" y="446.2">courtlistener</text>
 <circle cx="719.3" cy="415.7" r="5" fill="#fff" stroke="#F8B61C" stroke-width="3"><title>cooklang/cookcli: 2 merged PRs, 1,483 stars</title></circle>
 <text x="731.3" y="419.7">cookcli</text>
-<circle cx="730.0" cy="382.6" r="5" fill="#fff" stroke="#F8B61C" stroke-width="3"><title>Leantime/leantime: 1 merged PR, 12,280 stars</title></circle>
+<circle cx="730.0" cy="382.6" r="5" fill="#fff" stroke="#F8B61C" stroke-width="3"><title>Leantime/leantime: 1 merged PR, 12,283 stars</title></circle>
 <text x="718.0" y="386.6" text-anchor="end" font-weight="700">leantime</text>
 </g></g>
 <rect x="40" y="705" width="26" height="16" rx="8" fill="#E3002C"/>
