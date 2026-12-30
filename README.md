@@ -13,7 +13,7 @@ I fix bugs and add features in other people's projects, mostly in Python and Typ
 #### Lines
 
 <details>
-<summary><b>F · Finance line 金融量化線</b> · 14 stations, 20 merged PRs</summary>
+<summary><b>F · Finance line 金融量化線</b> · 15 stations, 22 merged PRs</summary>
 
 | Station | What I did |
 |---|---|
@@ -24,6 +24,7 @@ I fix bugs and add features in other people's projects, mostly in Python and Typ
 | [FinMind/FinMind](https://github.com/FinMind/FinMind) · 3k★ ⇄ T | Size candlestick-chart subplots evenly when all indicator panels are on, so they no longer squeeze together ([#491](https://github.com/FinMind/FinMind/pull/491)) |
 | [TA-Lib/ta-lib](https://github.com/TA-Lib/ta-lib) · 2k★ ⇄ D | Make ranged indicator calls on the npm package's WASM path copy only the bars they read: a last-bar ATR call over a million bars went from 589 µs to 0.4 µs ([#612](https://github.com/TA-Lib/ta-lib/pull/612)) |
 | [easystats/performance](https://github.com/easystats/performance) · 1k★ | New feature: robust fit indices (scaled chi-square, robust CFI, TLI and RMSEA) for lavaan structural equation models in `model_performance()` and `compare_performance()` ([#1029](https://github.com/easystats/performance/pull/1029)) |
+| [bashtage/linearmodels](https://github.com/bashtage/linearmodels) · 1k★ | New feature: clustered weights and clustered standard errors for system GMM in this panel and instrumental-variable regression library ([#967](https://github.com/bashtage/linearmodels/pull/967)); asset pricing models now use the t and F distributions when `debiased=True`, instead of the normal and chi-squared ([#965](https://github.com/bashtage/linearmodels/pull/965)) |
 | [rsheftel/pandas_market_calendars](https://github.com/rsheftel/pandas_market_calendars) · 1k★ ⇄ T | New feature: Taiwan Futures Exchange (TAIFEX) calendars, with the after-hours session counted toward the next trading day ([#536](https://github.com/rsheftel/pandas_market_calendars/pull/536)) |
 | [1200wd/bitcoinlib](https://github.com/1200wd/bitcoinlib) | Make signing in this Bitcoin library keep going over the other inputs and keys when one of them cannot be signed, instead of stopping at the first one ([#540](https://github.com/1200wd/bitcoinlib/pull/540)) |
 | [abstractqqq/polars_ds_extension](https://github.com/abstractqqq/polars_ds_extension) | New feature: quantile regression (`pds.quantile_reg`) in this Polars data-science extension, fitting the median or any other quantile in eager, lazy and grouped queries ([#498](https://github.com/abstractqqq/polars_ds_extension/pull/498)) |
